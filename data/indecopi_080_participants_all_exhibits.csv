@@ -1,0 +1,206 @@
+process_id_master,firm_canonical,role,won,source_exhibits,exhibit_id,exhibit_owner,role_in_exhibit,cover_bidder,participant,support_status,source_page,reading_confidence
+0-2004-MTC,Altesa,winner_member,True,OBN10,,,,,,,,
+0-2004-MTC,Upaca,winner_member,True,OBN10,,,,,,,,
+0-2004-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+8-2005-MTC,Iccgsa,winner_member,True,OBN10,,,,,,,,
+8-2005-MTC,JCCG,winner_member,True,OBN10,,,,,,,,
+8-2005-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+5-2006-MTC,Iccgsa,winner_member,True,OBN10,,,,,,,,
+5-2006-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+24-2006-MTC,Camargo Correa,winner_member,True,OBN10,,,,,,,,
+24-2006-MTC,Queiroz Galvao,winner_member,True,OBN10,,,,,,,,
+24-2006-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+8-2008-,Energoprojekt,winner_member,True,OBN10,,,,,,,,
+8-2008-,Johesa,winner_member,True,OBN10,,,,,,,,
+8-2008-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+9-2009-MTC,GyM,winner_member,True,"CSP18,OBN10",,,,,,,,
+9-2009-MTC,Iccgsa,winner_member,True,"CSP18,OBN10",,,,,,,,
+9-2009-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+9-2009-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+24-2009-|CLASICO,Grupo OHL,winner_member,True,OBN10,,,,,,,,
+24-2009-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+2-2010-MTC,CASA,winner_member,True,"CSP18,OBN10",,,,,,,,
+2-2010-MTC,Grupo Plaza,winner_member,True,"CSP18,OBN10",,,,,,,,
+2-2010-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+2-2010-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+1-2011-MTC,Conalvias,winner_member,True,"CSP18,OBN10",,,,,,,,
+1-2011-MTC,Conciviles,winner_member,True,"CSP18,OBN10",,,,,,,,
+1-2011-MTC,Energoprojekt,winner_member,True,"CSP18,OBN10",,,,,,,,
+1-2011-MTC,Superconcreto,winner_member,True,"CSP18,OBN10",,,,,,,,
+1-2011-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+1-2011-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+2-2011-|CLASICO,Cosapi,winner_member,True,OBN10,,,,,,,,
+2-2011-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+6-2011-MTC,Eivisac,winner_member,True,"CSP18,OBN10",,,,,,,,
+6-2011-MTC,GyM,winner_member,True,"CSP18,OBN10",,,,,,,,
+6-2011-MTC,Iccgsa,winner_member,True,"CSP18,OBN10",,,,,,,,
+6-2011-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+6-2011-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+7-2011-MTC,Camargo Correa,winner_member,True,"CSP18,OBN10",,,,,,,,
+7-2011-MTC,E. Reyna,winner_member,True,"CSP18,OBN10",,,,,,,,
+7-2011-MTC,Queiroz Galvao,winner_member,True,"CSP18,OBN10",,,,,,,,
+7-2011-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+7-2011-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+8-2011-MTC,Constructora Malaga,winner_member,True,"CSP18,OBN10",,,,,,,,
+8-2011-MTC,Johesa,winner_member,True,"CSP18,OBN10",,,,,,,,
+8-2011-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+8-2011-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+14-2011-|CLASICO,JCCG,winner_member,True,OBN10,,,,,,,,
+14-2011-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+19-2011-|CLASICO,Constructora Malaga,winner_member,True,OBN10,,,,,,,,
+19-2011-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+3-2012-,Conalvias,winner_member,True,OBN10,,,,,,,,
+3-2012-,Energoprojekt,winner_member,True,OBN10,,,,,,,,
+3-2012-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+7-2012-MTC,Constructora Malaga,winner_member,True,"CSP18,OBN10",,,,,,,,
+7-2012-MTC,Constructora TP,winner_member,True,"CSP18,OBN10",,,,,,,,
+7-2012-MTC,Grupo OHL,winner_member,True,"CSP18,OBN10",,,,,,,,
+7-2012-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+7-2012-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+8-2012-,E. Reyna,winner_member,True,OBN10,,,,,,,,
+8-2012-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+13-2012-,Superconcreto,winner_member,True,OBN10,,,,,,,,
+13-2012-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+16-2012-,Aramsa,winner_member,True,OBN10,,,,,,,,
+16-2012-,CASA,winner_member,True,OBN10,,,,,,,,
+16-2012-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+18-2012-,Queiroz Galvao,winner_member,True,OBN10,,,,,,,,
+18-2012-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+27-2012-MTC,Andrade Gutierrez,winner_member,True,"CSP18,OBN10",,,,,,,,
+27-2012-MTC,JJC,winner_member,True,"CSP18,OBN10",,,,,,,,
+27-2012-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+27-2012-MTC,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+29-2012-,CyM,winner_member,True,OBN10,,,,,,,,
+29-2012-,Johesa,winner_member,True,OBN10,,,,,,,,
+29-2012-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+8-2013-|CLASICO,Iccgsa,winner_member,True,OBN10,,,,,,,,
+8-2013-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+3-2013-,Aterpa,winner_member,True,OBN10,,,,,,,,
+3-2013-,Conalvias,winner_member,True,OBN10,,,,,,,,
+3-2013-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+112-2013-|CLASICO,E. Reyna,winner_member,True,OBN10,,,,,,,,
+112-2013-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+1-2014-,Cosapi,winner_member,True,OBN10,,,,,,,,
+1-2014-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+5-2014-,JJC,winner_member,True,OBN10,,,,,,,,
+5-2014-,Upaca,winner_member,True,OBN10,,,,,,,,
+5-2014-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+6-2014-,Aterpa,winner_member,True,OBN10,,,,,,,,
+6-2014-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+3-2014-,Constructora TP,winner_member,True,OBN10,,,,,,,,
+3-2014-,Grupo OHL,winner_member,True,OBN10,,,,,,,,
+3-2014-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+16-2014-,Aramsa,winner_member,True,OBN10,,,,,,,,
+16-2014-,CASA,winner_member,True,OBN10,,,,,,,,
+16-2014-,E. Reyna,winner_member,True,OBN10,,,,,,,,
+16-2014-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+17-2014-,Energoprojekt,winner_member,True,OBN10,,,,,,,,
+17-2014-,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+2-2015-|CLASICO,Constructora Malaga,winner_member,True,OBN10,,,,,,,,
+2-2015-|CLASICO,Johesa,winner_member,True,OBN10,,,,,,,,
+2-2015-|CLASICO,San Martin,winner_member,True,OBN10,,,,,,,,
+2-2015-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+3-2015-|CLASICO,Johesa,winner_member,True,OBN10,,,,,,,,
+3-2015-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+9-2015-|CLASICO#c2,Iccgsa,winner_member,True,OBN10,,,,,,,,
+9-2015-|CLASICO#c2,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+18-2015-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+17-2015-|CLASICO,Iccgsa,winner_member,True,OBN10,,,,,,,,
+17-2015-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+20-2015-|CLASICO,CASA,winner_member,True,OBN10,,,,,,,,
+20-2015-|CLASICO,Obrainsa,cover_bidder_listowner,False,OBN10,,,,,,,,
+9-2002-MTC,Aramsa,winner_member,True,CSP18,,,,,,,,
+9-2002-MTC,CASA,winner_member,True,CSP18,,,,,,,,
+9-2002-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+6-2005-MTC,Iccgsa,winner_member,True,CSP18,,,,,,,,
+6-2005-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+20-2009-MTC,JJC,winner_member,True,CSP18,,,,,,,,
+20-2009-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+12-2008-MTC,CASA,winner_member,True,CSP18,,,,,,,,
+12-2008-MTC,E. Reyna,winner_member,True,CSP18,,,,,,,,
+12-2008-MTC,Obrainsa,winner_member,True,CSP18,,,,,,,,
+12-2008-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+24-2008-MTC,Iccgsa,winner_member,True,CSP18,,,,,,,,
+24-2008-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+1-2010-MTC,Camargo Correa,winner_member,True,CSP18,,,,,,,,
+1-2010-MTC,Queiroz Galvao,winner_member,True,CSP18,,,,,,,,
+1-2010-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+12-2010-MTC,Iccgsa,winner_member,True,CSP18,,,,,,,,
+12-2010-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+4-2010-MTC,Obrainsa,winner_member,True,CSP18,,,,,,,,
+4-2010-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+11-2010-MTC,Johesa,winner_member,True,CSP18,,,,,,,,
+11-2010-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+2-2011-MTC,Altesa,winner_member,True,CSP18,,,,,,,,
+2-2011-MTC,CASA,winner_member,True,CSP18,,,,,,,,
+2-2011-MTC,Conciviles,winner_member,True,CSP18,,,,,,,,
+2-2011-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+14-2011-MTC,OAS,winner_member,True,CSP18,,,,,,,,
+14-2011-MTC,Upaca,winner_member,True,CSP18,,,,,,,,
+14-2011-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+9-2012-MTC,Energoprojekt,winner_member,True,CSP18,,,,,,,,
+9-2012-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+23-2012-MTC,Iccgsa,winner_member,True,CSP18,,,,,,,,
+23-2012-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+33-2012-MTC,Altesa,winner_member,True,CSP18,,,,,,,,
+33-2012-MTC,Obrainsa,winner_member,True,CSP18,,,,,,,,
+33-2012-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+26-2012-MTC,GyM,winner_member,True,CSP18,,,,,,,,
+26-2012-MTC,Johesa,winner_member,True,CSP18,,,,,,,,
+26-2012-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+2-2014-MTC,JJC,winner_member,True,CSP18,,,,,,,,
+2-2014-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+5-2014-MTC,Obrainsa,winner_member,True,CSP18,,,,,,,,
+5-2014-MTC,Cosapi,cover_bidder_listowner,False,CSP18,,,,,,,,
+JJC01-LPN-1-2002,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,H
+JJC01-LPN-2-2002,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,H
+JJC01-LPN-4-2003,JJC,,True,,JJC01,JJC,winner_member,False,True,si,312.0,H
+JJC01-LPN-1-2004,JJC,,True,,JJC01,JJC,winner_member,False,True,si_star,312.0,H
+JJC01-LPN-2-2004,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,H
+JJC01-LPN-6-2004,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,H
+JJC01-LPN-8-2004,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,H
+JJC01-LPN-1-2005,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,H
+8-2005-MTC-i2,JJC,,True,,JJC01,JJC,winner_member,False,True,si,312.0,H
+6-2005-MTC,JJC,,True,,JJC01,JJC,winner_member,False,True,si_star,312.0,H
+JJC01-LP-PSA-1-2007,JJC,,False,,JJC01,JJC,participant_no_support,False,True,no,312.0,H
+JJC01-LP-PSA-2-2007,JJC,,False,,JJC01,JJC,participant_no_support,False,True,no,312.0,M
+JJC01-LP-3-2009,JJC,,True,,JJC01,JJC,winner_member,False,True,si,312.0,M
+JJC01-LP-4-2009,JJC,,False,,JJC01,JJC,participant_no_support,False,True,no,312.0,M
+JJC01-LP-8-2009,JJC,,False,,JJC01,JJC,participant_no_support,False,True,no,312.0,M
+JJC01-LP-16-2009,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,M
+JJC01-LP-3-2009b,JJC,,True,,JJC01,JJC,winner_member,False,True,si,312.0,L
+JJC01-LP-5-2009,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,M
+20-2009-MTC,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,M
+JJC01-LP-17-2009,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,M
+12-2010-MTC,JJC,,True,,JJC01,JJC,winner_member,False,True,si_star,312.0,M
+1-2010-MTC,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,M
+2-2010-MTC,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,M
+JJC01-LP-9-2010,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,M
+JJC01-LP-8-2010,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,M
+11-2010-MTC,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,M
+11-2010-MTC,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,312.0,L
+1-2011-MTC,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,M
+2-2011-MTC,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,M
+6-2011-MTC,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,M
+7-2011-MTC,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,M
+8-2011-MTC,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,M
+1-2011-MTC,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,L
+14-2011-MTC,JJC,,True,,JJC01,JJC,winner_member,False,True,si,312.0,M
+19-2011-|CLASICO,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,M
+3-2012-,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,M
+3-2012-,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,312.0,L
+16-2012-,JJC,,False,,JJC01,JJC,cover_bidder,True,True,si,313.0,H
+18-2012-,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,313.0,H
+23-2012-MTC,JJC,,True,,JJC01,JJC,winner_member,False,True,si,313.0,H
+27-2012-MTC,JJC,,True,,JJC01,JJC,winner_member,False,True,si,313.0,H
+7-2012-MTC,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,313.0,L
+33-2012-MTC,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,313.0,L
+8-2013-|CLASICO,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,313.0,M
+2-2014-MTC,JJC,,True,,JJC01,JJC,winner_member,False,True,si,313.0,M
+5-2014-MTC,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,313.0,M
+17-2014-,JJC,,True,,JJC01,JJC,winner_member,False,True,si,313.0,M
+9-2015-|CLASICO#c2,JJC,,False,,JJC01,JJC,cover_bidder_uncertain_target,True,True,si_star,313.0,M
+20-2015-|CLASICO,JJC,,False,,JJC01,JJC,participant_no_support,False,True,no,313.0,H
+JJC01-LP-SM-4-2016,JJC,,False,,JJC01,JJC,participant_no_support,False,True,no,313.0,H
+JJC01-LP-SM-13-2016,JJC,,False,,JJC01,JJC,participant_no_support,False,True,no,313.0,H
+JJC01-LP-SM-12-2016,JJC,,False,,JJC01,JJC,participant_no_support,False,True,no,313.0,H

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+*.aux
+.DS_Store
+data/raw/
+data/state/
+DETALLE_INVERSIONES.csv
+CIERRE_INVERSIONES.csv
