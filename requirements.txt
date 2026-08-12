@@ -1,0 +1,22 @@
+# Replication environment for "The Price of Corruption: Evidence from Lava Jato and the
+# Construction Club in Peru". Versions are the ones the frozen manuscript was produced with,
+# verified by the clean-room reproduction: every manuscript table regenerates bit-identically
+# and every figure regenerates to the same content.
+#
+# pyfixest is pinned because gen_matched_main.py could not run at all without it, which the
+# clean-room caught. Do not treat any of these as optional.
+
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.17.1
+statsmodels==0.14.6
+pyfixest==0.60.0
+matplotlib==3.11.0
+networkx==3.6.1
+geopandas==1.1.4
+shapely==2.1.2
+openpyxl==3.1.5
+pymupdf==1.28.0
+
+# Stata 17 is also required. Only Stata 17 is licensed on this machine; 15 and 16 have expired.
+# Stata packages used: reghdfe, ftools, boottest, honestdid, csdid, did_imputation, event_plot.

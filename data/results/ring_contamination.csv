@@ -1,0 +1,5 @@
+ring,treated,control,treated_near_competitive,control_near_colluded
+0-5,139,49,0.065,0.388
+5-10,102,36,0.078,0.278
+10-20,270,68,0.059,0.309
+20-40,471,128,0.034,0.203

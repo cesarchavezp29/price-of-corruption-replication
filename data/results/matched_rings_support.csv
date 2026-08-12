@@ -1,0 +1,5 @@
+ring,tag,pairs,roads,districts,rows,treated_districts,control_districts
+0-5 km,r0005,43,8,184,2633,139,49
+5-10 km,r0510,20,6,136,1341,102,36
+10-20 km,r1020,37,8,332,3905,270,68
+20-40 km,r2040,43,8,554,7688,471,128
